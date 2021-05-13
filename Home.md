@@ -7,3 +7,6 @@ Welcome to the ExapisSOP wiki!
 **Pages**
 * [日本語](https://takym.github.io/ExapisSOP/wiki/Home.ja)
 * [English](https://takym.github.io/ExapisSOP/wiki/Home.en)
+
+**Related Project**
+* [TakymLib](https://github.com/YigtyORG/TakymLib).
