@@ -8,5 +8,5 @@ Welcome to the ExapisSOP wiki!
 * [日本語](https://takym.github.io/ExapisSOP/wiki/Home.ja)
 * [English](https://takym.github.io/ExapisSOP/wiki/Home.en)
 
-**Related Project**
+**Related Projects**
 * [TakymLib](https://github.com/YigtyORG/TakymLib).
